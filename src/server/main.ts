@@ -2,7 +2,7 @@
 import { prettyJSON } from 'hono/pretty-json';
 
 import { createHonoApp } from './common/app';
-import { postApi } from './post/api';
+import { postApi } from './post/routes';
 
 const app = createHonoApp().basePath('/api');
 app.use(prettyJSON());
